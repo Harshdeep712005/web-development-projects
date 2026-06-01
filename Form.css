@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+.Hero-content{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    background-image: linear-gradient(to top right, rgb(163, 125, 216) 0%,rgb(126, 67, 162) 100%);
+}
+.form{
+    height: 100%;
+    width: 40%;
+    border: 1px solid black;
+    text-align: center;
+    background-image: linear-gradient(to top left, rgb(212, 160, 212) 0%,purple 100%);
+}
+.Heading{
+    font-size: larger;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 2%;
+}
+.name{
+height: 5%;
+width: 50%;
+border-radius: 10px;
+margin-top: 5%;
+}
+.fathername{
+    height: 5%;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.email{
+    height: 5%;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.phnnumber{
+    height: 5%;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.rollnumber{
+    height: 5%;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.address{
+    height: 5%;
+    width: 50%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.button{
+    height: 5%;
+    width: 30%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.p{
+    margin-top: 2.5%;
+}
